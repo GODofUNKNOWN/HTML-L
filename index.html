@@ -1,305 +1,60 @@
-?::: 
-```html
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Professional Resume</title>
-
-<style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Atul Bane's personal website. Explore projects, articles, and contact information.">
+  <meta name="author" content="Atul Bane">
+  <title>Home | Atul Bane</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #183153;
+      background: #f4f7fb;
     }
-
-    body {
-        font-family: Arial, Helvetica, sans-serif;
-        background: #f2f4f7;
-        color: #333;
-        line-height: 1.5;
-    }
-
-    .resume {
-        max-width: 850px;
-        margin: 30px auto;
-        background: #fff;
-        padding: 45px 55px;
-        box-shadow: 0 2px 12px rgba(0,0,0,0.08);
-    }
-
-    /* Header */
-    header {
-        border-bottom: 2px solid #222;
-        padding-bottom: 18px;
-        margin-bottom: 22px;
-    }
-
-    h1 {
-        font-size: 30px;
-        color: #172b4d;
-        margin-bottom: 5px;
-        letter-spacing: 0.5px;
-    }
-
-    .designation {
-        font-size: 15px;
-        color: #555;
-        font-weight: bold;
-        margin-bottom: 10px;
-    }
-
-    .contact {
-        font-size: 12px;
-        color: #555;
-    }
-
-    .contact span {
-        margin-right: 12px;
-    }
-
-    /* Sections */
-    section {
-        margin-bottom: 22px;
-    }
-
-    h2 {
-        font-size: 15px;
-        color: #172b4d;
-        text-transform: uppercase;
-        border-bottom: 1px solid #bbb;
-        padding-bottom: 5px;
-        margin-bottom: 10px;
-        letter-spacing: 0.7px;
-    }
-
-    p {
-        font-size: 13px;
-        text-align: justify;
-    }
-
-    .item {
-        margin-bottom: 13px;
-    }
-
-    .item h3 {
-        font-size: 14px;
-        color: #222;
-    }
-
-    .subheading {
-        font-size: 12px;
-        color: #666;
-        margin-bottom: 5px;
-    }
-
-    ul {
-        padding-left: 18px;
-        margin-top: 5px;
-    }
-
-    li {
-        font-size: 12.5px;
-        margin-bottom: 4px;
-    }
-
-    /* Skills */
-    .skills {
-        font-size: 13px;
-        line-height: 1.8;
-    }
-
-    .skills strong {
-        color: #222;
-    }
-
-    /* Print */
-    @media print {
-        body {
-            background: white;
-        }
-
-        .resume {
-            margin: 0 auto;
-            padding: 20px 30px;
-            max-width: 100%;
-            box-shadow: none;
-        }
-
-        @page {
-            size: A4;
-            margin: 10mm;
-        }
-
-        section {
-            break-inside: avoid;
-        }
-    }
-
-    /* Mobile */
-    @media screen and (max-width: 600px) {
-        .resume {
-            margin: 0;
-            padding: 25px 20px;
-        }
-
-        h1 {
-            font-size: 25px;
-        }
-
-        .contact span {
-            display: block;
-            margin-bottom: 3px;
-        }
-    }
-</style>
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.6; }
+    .site-header { background: #183153; color: #fff; }
+    .header-inner { max-width: 960px; margin: 0 auto; padding: 1rem 1.25rem 0; }
+    .site-header h1 { margin: 0 0 .75rem; font-size: 1.6rem; }
+    nav ul { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0; padding: 0; }
+    nav a { display: block; padding: .65rem .9rem; border-radius: .5rem .5rem 0 0; color: #e9f1ff; text-decoration: none; }
+    nav a:hover, nav a:focus-visible { background: #31547f; color: #fff; }
+    nav a[aria-current="page"] { background: #f4f7fb; color: #183153; font-weight: 700; }
+    main { max-width: 960px; min-height: 65vh; margin: 2rem auto; padding: 0 1.25rem; }
+    section, article { background: #fff; border: 1px solid #dce5f0; border-radius: .75rem; padding: 1.25rem; }
+    h2 { margin-top: 0; }
+    article { margin-top: 1rem; }
+    footer { border-top: 1px solid #dce5f0; padding: 1rem 1.25rem; text-align: center; color: #52677f; }
+    a { color: #1769aa; }
+    @media (max-width: 520px) { nav ul { gap: .2rem; } nav a { padding: .55rem .65rem; } main { margin-top: 1.25rem; } }
+  </style>
 </head>
-
 <body>
-
-<div class="resume">
-
-    <!-- HEADER -->
-    <header>
-        <h1>ABC</h1>
-
-        <div class="designation">
-            SDE Professional
-        </div>
-
-        <div class="contact">
-            <span>📞 +91 XXXXX XXXXX</span>
-            <span>✉ yourmail@email.com</span>
-            <span>Mumbai, Maharashtra</span>
-            <span>LinkedIn: linkedin.com/in/ABC</span>
-        </div>
-    </header>
-
-
-    <!-- PROFESSIONAL SUMMARY -->
-    <section>
-        <h2>Professional Summary</h2>
-
-        <p>
-            Electronics and Telecommunication Engineer with a
-            Master's degree in Management Studies (Operations).
-            Knowledge of supply chain management, procurement,
-            logistics coordination and business operations.
-            Skilled in Advanced Excel, Power BI and data analysis,
-            with an interest in process improvement and
-            operational efficiency.
-        </p>
+  <header class="site-header">
+    <div class="header-inner">
+    <h1>Atul Bane</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="welcome-heading">
+      <h2 id="welcome-heading">Welcome</h2>
+      <p>Welcome to my personal website. Here you can learn about my projects, read my articles, and get in touch.</p>
     </section>
-
-
-    <!-- EXPERIENCE -->
-    <section>
-        <h2>Professional Experience</h2>
-
-        <div class="item">
-            <h3>Operations Intern | XYZ</h3>
-
-            <div class="subheading">
-                Location | AUG 2025 – Aug 2026
-            </div>
-
-            <ul>
-                <li>Supported business operations and coordination activities.</li>
-                <li>Assisted in process monitoring and operational reporting.</li>
-                <li>Coordinated with stakeholders to ensure timely execution.</li>
-            </ul>
-        </div>
-
-        <div class="item">
-            <h3>Sourcing Intern | Monte South Project</h3>
-
-            <div class="subheading">
-                Company Name | june 2025 – aug 2025
-            </div>
-
-            <ul>
-                <li>Executed 200+ outbound calls to prospective channel partners and customers.</li>
-                <li>Conducted channel partner meetings and shared project insights.</li>
-                <li>Maintained follow-ups and achieved a 90% client response rate.</li>
-            </ul>
-        </div>
-    </section>
-
-
-    <!-- EDUCATION -->
-    <section>
-        <h2>Education</h2>
-
-        <div class="item">
-            <h3>Master of Management Studies (MMS) – Operations</h3>
-            <div class="subheading">
-                TYU College | Mumbai University | 2025
-            </div>
-        </div>
-
-        <div class="item">
-            <h3>Bachelor of Engineering – Electronics & Telecommunication</h3>
-            <div class="subheading">
-                TYU Coleege | 2022
-            </div>
-        </div>
-    </section>
-
-
-    <!-- SKILLS -->
-    <section>
-        <h2>Core Competencies</h2>
-
-        <div class="skills">
-            <strong>Supply Chain:</strong>
-            Procurement, Purchasing, Logistics, Inventory Management
-            <br>
-
-            <strong>Technical:</strong>
-            Advanced Excel, Power BI, SQL, Python
-            <br>
-
-            <strong>Operations:</strong>
-            Process Mapping, MIS Reporting, Data Analysis
-            <br>
-
-            <strong>Soft Skills:</strong>
-            Communication, Negotiation, Problem Solving,
-            Stakeholder Management
-        </div>
-    </section>
-
-
-    <!-- CERTIFICATIONS -->
-    <section>
-        <h2>Certifications</h2>
-
-        <ul>
-            <li>Microsoft Excel / Advanced Excel</li>
-            <li>Supply Chain Management</li>
-            <li>Python Programming</li>
-            <li>Power BI</li>
-        </ul>
-    </section>
-
-
-    <!-- PROJECTS -->
-    <section>
-        <h2>Academic Projects</h2>
-
-        <div class="item">
-            <h3>DROWINESS DETECTION SYSTEM USING PYTHON</h3>
-            <p>
-                Developed a real-time drowsiness detection system using Python and OpenCV, achieving 95% accuracy in identifying driver fatigue.
-            </p>
-        </div>
-    </section>
-
-
-</div>
-
+  </main>
+  <footer>
+    <p>&copy; 2026 Atul Bane</p>
+  </footer>
 </body>
 </html>
-```
+
+
